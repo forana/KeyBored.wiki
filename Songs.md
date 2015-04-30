@@ -655,6 +655,15 @@ ghj kle reh
 gfjh kjlk ewre tryu ty
 ```
 
+##  Stairway to Heaven (intro) - Led Zeppelin
+by Jurisnoctis
+
+```
+(Parens are played at the same time/press)
+s f h w (se) h f e (sr) h f r (JU) g s J (mh) f s f… h f s (ac) (sf) (sf) s j h
+s f h w (se) h f e (sr) h f r (JU) g s J (mh) f s f… h f s (ac) (sf) (sf)
+```
+
 ## Super Mario Theme
 by theinsanemao
 
